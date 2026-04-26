@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Palette</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!--1. header -->
+   <header>
+     <h1>Paletto</h1>
+    <p>Click to copy color</p>
+    </header>
+
+    <!-- 2. Controls -->
+    <select id="mode">
+        <option value="random">random</option>
+        <option value="analogous">analogous</option>
+        <option value="complementary">complementary</option>
+        <option value="pastel">pastel</option>
+        <option value="dark">dark</option>
+        <option value="neon">neon</option>
+    </select>
+    
+    <button id="generate">Generate</button>
+
+    <!-- 3. Palette (swatches ) -->
+     <div id="palette"></div>
+
+     <!-- 4. actions -->
+      <button id="save-btn">Save Palette</button>
+
+
+      <!-- 5. Saved palettes -->
+       <h2>Saved Palettes</h2>
+       <div id="saved-list"></div>
+
+    
+
+
+    <script src="app.js"></script>
+</body>
+</html>
